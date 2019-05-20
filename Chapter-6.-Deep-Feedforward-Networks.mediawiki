@@ -3,7 +3,7 @@
 6.2. Gradient-Based Learning
     6.2.1. Cost Functions
         6.2.1.1. Learning Conditional Distribution with Maximum Likelihood
-        6.2.1.2 Learning Conditional Statistics
+        6.2.1.2. Learning Conditional Statistics
     6.2.2. Output Units
         6.2.2.1. Learning Units for Gaussian Output Distributions
         6.2.2.2. Sigmoid Units for Bernoulli Output Distributions
