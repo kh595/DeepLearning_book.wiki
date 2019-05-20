@@ -16,6 +16,8 @@ maximum log-likelihood
    * 다만
       * linear model 에서 성립
       * 우리의 모델이 predict the mean of gaussian 일 때 성립
+   * gradient descent 사용시 성능 나쁨
+      * graient 가 saturate
  * cross-entropy
     * between 
        * the training data
